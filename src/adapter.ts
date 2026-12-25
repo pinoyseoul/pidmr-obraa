@@ -530,6 +530,19 @@ export class ObraaPidmrAdapter {
         healedImmutableSha256 = res.ok
       }
 
+      // Self-healing #2: duplicate fingerprint already sealed under existingSlug
+      if (res.status === 409 && errorCode.includes('DUPLICATE_FINGERPRINT') && body?.data?.existingSlug) {
+        return {
+          pid: String(body.data.existingSlug),
+          ok: true,
+          action: 'unchanged',
+          status: 409,
+          retries,
+          payload,
+          response: body,
+        }
+      }
+
       if (!res.ok) {
         return {
           pid: payload.pid,
