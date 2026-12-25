@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "pidmr-obraa: Self-Contained EOSC PIDMR Bridge with Web Archiving and W3C TDMRep"
+authors:
+  - family-names: "Ang"
+    given-names: "Nash"
+    affiliation: "OBRAA"
+    orcid: "https://orcid.org/0009-0001-7920-4027"
+repository-code: "https://github.com/pinoyseoul/pidmr-obraa"
+license: "Apache-2.0"
+keywords:
+  - "EOSC"
+  - "PIDMR"
+  - "Internet Archive"
+  - "W3C TDMRep"
+  - "digital preservation"
+  - "TypeScript"
+  - "OBRAA"
