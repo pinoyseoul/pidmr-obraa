@@ -1,5 +1,7 @@
 # pidmr-obraa
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25638345.svg)](https://doi.org/10.5281/zenodo.25638345)
+
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)](https://nodejs.org/)
 [![EOSC PIDMR](https://img.shields.io/badge/EOSC-PIDMR%2050%2B%20Providers-1f6feb.svg)](https://faircore4eosc.eu/eosc-core-components/eosc-pid-meta-resolver-pidmr)
