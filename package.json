@@ -1,0 +1,61 @@
+{
+  "name": "pidmr-obraa",
+  "version": "0.1.0",
+  "description": "Self-contained TypeScript adapter and CLI bridging EOSC PIDMR and OBRAA (dx.obraa.org / obraa.org) for universal PID ingestion, dry-run validation, and 3-mode provider verification.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pinoyseoul/pidmr-obraa.git"
+  },
+  "homepage": "https://github.com/pinoyseoul/pidmr-obraa#readme",
+  "bugs": {
+    "url": "https://github.com/pinoyseoul/pidmr-obraa/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "pidmr-obraa": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "providers",
+    ".env.example",
+    "LICENSE",
+    "README.md",
+    "codemeta.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "obraa",
+    "pidmr",
+    "eosc",
+    "persistent-identifiers",
+    "ark",
+    "doi",
+    "isan",
+    "isbn",
+    "swhid",
+    "fdo",
+    "typescript",
+    "cli"
+  ]
+}

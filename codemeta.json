@@ -1,0 +1,26 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "type": "SoftwareSourceCode",
+  "applicationCategory": "PIDMR - OBRAA Adapter",
+  "codeRepository": "https://github.com/pinoyseoul/pidmr-obraa",
+  "issueTracker": "https://github.com/pinoyseoul/pidmr-obraa/issues",
+  "description": "Self-contained TypeScript adapter and CLI bridging EOSC PIDMR and OBRAA (dx.obraa.org / obraa.org) for universal PID ingestion, dry-run validation, and 3-mode provider verification.",
+  "keywords": [
+    "OBRAA",
+    "PIDMR",
+    "EOSC",
+    "Persistent Identifiers",
+    "ARK",
+    "DOI",
+    "ISAN",
+    "SWHID",
+    "FAIR Digital Objects",
+    "TypeScript"
+  ],
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "name": "pidmr-obraa",
+  "programmingLanguage": "TypeScript",
+  "runtimePlatform": "Node.js / Web Fetch API",
+  "version": "0.1.0",
+  "developmentStatus": "active"
+}

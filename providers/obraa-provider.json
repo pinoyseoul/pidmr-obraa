@@ -1,0 +1,55 @@
+{
+  "type": "obraa",
+  "name": "OBRAA (Open Bond for Rights and Asset Authenticity)",
+  "description": "Persistent identifier registry and ARK NAAN 35919 authority covering both Academic IP and Creative IP with machine-actionable manifests, COAR access rights, W3C TDM consent, and Internet Archive preservation.",
+  "regexes": [
+    "^ark:\\/?35919\\/[a-z0-9][a-z0-9._\\/-]+$"
+  ],
+  "relies_on_dois": false,
+  "validator": "NONE",
+  "resolution_modes": [
+    {
+      "mode": "landingpage",
+      "name": "Landing Page",
+      "endpoints": [
+        {
+          "link": "https://obraa.org/dx/%s",
+          "provider": "obraa"
+        }
+      ]
+    },
+    {
+      "mode": "metadata",
+      "name": "Metadata",
+      "endpoints": [
+        {
+          "link": "https://obraa.org/api/manifest/%s.json",
+          "provider": "obraa"
+        },
+        {
+          "link": "https://dx.obraa.org/%s?mode=metadata",
+          "provider": "obraa"
+        }
+      ]
+    },
+    {
+      "mode": "resource",
+      "name": "Resource",
+      "endpoints": [
+        {
+          "link": "https://obraa.org/api/manifest/%s.json",
+          "provider": "obraa"
+        }
+      ]
+    }
+  ],
+  "resource_path_in_metadata": [
+    {
+      "provider": "obraa",
+      "path": "url"
+    }
+  ],
+  "examples": [
+    "ark:35919/p1example1"
+  ]
+}
