@@ -1,7 +1,5 @@
 # pidmr-obraa
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25638345.svg)](https://doi.org/10.5281/zenodo.25638345)
-
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)](https://nodejs.org/)
 [![EOSC PIDMR](https://img.shields.io/badge/EOSC-PIDMR%2050%2B%20Providers-1f6feb.svg)](https://faircore4eosc.eu/eosc-core-components/eosc-pid-meta-resolver-pidmr)
@@ -17,7 +15,7 @@ Most repositories, archives, studios, and presses already mint persistent identi
 - **Internet Archive Preservation:** Landing pages break over time. Once registered with OBRAA, your public landing page is automatically queued for Internet Archive (Wayback Machine) snapshotting.
 - **AI Scraper Consent:** Registering a work with OBRAA emits machine-readable AI opt-out signals (`TDM-Reservation: 1`, `Content-Usage: ai=n`, `Content-Signal: ai-train=no`, `X-Robots-Tag: noai, noimageai`) on its resolution endpoints by default.
 - **File Authenticity:** When an upstream provider publishes a real SHA-256 checksum, OBRAA records it alongside the identifier so anyone can verify file integrity without uploading files. If the upstream record has no SHA-256 (or only MD5/SHA-1), the field is omitted and never invented.
-- **Global Discovery:** Registered records are indexed in the public [obraa.org](https://obraa.org) portal, exported over OAI-PMH (Dublin Core and DataCite 4.6), and submitted to search engines via IndexNow.
+- **Global Discovery:** Registered records are indexed in the public [obraa.org](https://obraa.org) portal, exported over OAI-PMH (Dublin Core and DataCite), and submitted to search engines via IndexNow.
 
 OBRAA is a metadata and resolver service, not a file host. This adapter sends only a small JSON metadata payload under 3 KB. Your files, manuscripts, media masters, and user accounts remain on your own systems.
 

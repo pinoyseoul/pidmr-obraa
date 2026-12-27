@@ -111,7 +111,7 @@ export function canonicalizeForObraa(rawPid: string): { pid: string, scheme: Obr
 }
 
 /**
- * Maps arbitrary upstream resource_type strings and PID schemes to DataCite 4.6/4.7 + Patent.
+ * Maps arbitrary upstream resource_type strings and PID schemes to DataCite + Patent.
  */
 export function mapToObraaResourceType(rawType: string | null | undefined, scheme: ObraaScheme): string {
   const lower = String(rawType || '').trim().toLowerCase()
