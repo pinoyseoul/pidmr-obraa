@@ -1,6 +1,6 @@
 {
   "name": "pidmr-obraa",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Self-contained TypeScript adapter and CLI bridging EOSC PIDMR and OBRAA (dx.obraa.org / obraa.org) for universal PID ingestion, dry-run validation, and 3-mode provider verification.",
   "license": "Apache-2.0",
   "repository": {
