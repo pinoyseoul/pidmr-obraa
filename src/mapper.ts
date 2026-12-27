@@ -111,22 +111,29 @@ export function canonicalizeForObraa(rawPid: string): { pid: string, scheme: Obr
 }
 
 /**
- * Maps arbitrary upstream resource_type strings and PID schemes to DataCite 4.6 + Patent.
+ * Maps arbitrary upstream resource_type strings and PID schemes to DataCite 4.6/4.7 + Patent.
  */
 export function mapToObraaResourceType(rawType: string | null | undefined, scheme: ObraaScheme): string {
   const lower = String(rawType || '').trim().toLowerCase()
-  if (lower.includes('dataset')) return 'Dataset'
-  if (lower.includes('software') || lower.includes('code')) return 'Software'
-  if (lower.includes('patent')) return 'Patent'
-  if (lower.includes('audiovisual') || lower.includes('video') || lower.includes('film') || lower.includes('movie')) return 'Audiovisual'
+  if (lower.includes('audiovisual') || lower.includes('video') || lower.includes('film') || lower.includes('movie') || lower.includes('movingimage')) return 'Audiovisual'
   if (lower.includes('sound') || lower.includes('audio') || lower.includes('music')) return 'Sound'
-  if (lower.includes('image') || lower.includes('figure') || lower.includes('photo')) return 'Image'
+  if (lower.includes('image') || lower.includes('figure') || lower.includes('photo') || lower.includes('stillimage')) return 'Image'
+  if (lower.includes('patent')) return 'Patent'
+  if (lower.includes('dataset')) return 'Dataset'
+  if (lower.includes('notebook')) return 'ComputationalNotebook'
+  if (lower.includes('workflow')) return 'Workflow'
+  if (lower.includes('software') || lower.includes('code')) return 'Software'
+  if (lower.includes('poster')) return 'Poster'
+  if (lower.includes('presentation') || lower.includes('slides')) return 'Presentation'
+  if (lower.includes('proceeding')) return 'ConferenceProceeding'
+  if (lower.includes('conference')) return 'ConferencePaper'
   if (lower.includes('preprint') || lower.includes('posted-content')) return 'Preprint'
   if (lower.includes('thesis') || lower.includes('dissertation')) return 'Dissertation'
   if (lower.includes('book-chapter') || lower.includes('chapter')) return 'BookChapter'
-  if (lower.includes('book')) return 'Book'
-  if (lower.includes('conference') || lower.includes('proceedings')) return 'ConferencePaper'
-  if (lower.includes('report') || lower.includes('presentation')) return 'Report'
+  if (lower.includes('book') || lower.includes('monograph')) return 'Book'
+  if (lower.includes('collection')) return 'Collection'
+  if (lower.includes('report')) return 'Report'
+  if (lower === 'journal' || lower === 'journal-issue' || lower === 'journal-volume') return 'Journal'
   if (lower.includes('article') || lower.includes('journal')) return 'JournalArticle'
 
   if (scheme === 'isan' || scheme === 'eidr') return 'Audiovisual'
